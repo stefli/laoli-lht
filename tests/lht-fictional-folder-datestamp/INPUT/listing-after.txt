@@ -1,0 +1,9 @@
+# 虚构列目录结果 · 运行后 · 禁止当作真实系统截图
+
+sample-inbox/
+  2026-11-21-notes.txt
+  2026-11-21-invoice-draft.csv
+  2026-11-21-readme.md
+  2026-10-01-already-named.txt
+  subfolder/
+    keep-me.txt

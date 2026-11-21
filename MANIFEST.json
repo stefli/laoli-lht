@@ -1,0 +1,98 @@
+{
+  "name": "laoli-lht",
+  "skill_title": "LHT 老李上手台实操视频",
+  "bot_nickname": "LHT 老李上手台",
+  "line": "LHT",
+  "line_full": "Lao Li Hands-on Tutorials",
+  "timezone": "Asia/Shanghai",
+  "exported_at": "2026-11-21 23:03:06 CST",
+  "source_skill_id": "skill-1795272765506",
+  "intended_repo": "https://github.com/stefli/laoli-lht",
+  "index_repo": "https://github.com/stefli/laoli-skills",
+  "render_template_status": "pending_sample_acceptance",
+  "hosts_verified": [],
+  "notes": [
+    "This pack is a text skill + task/test templates. It is not a finished reusable video render template.",
+    "Four-host testing has not been performed; hosts_verified is empty.",
+    "Fictional tests must not be published or treated as news.",
+    "No API keys, login state, or private model/gateway paths are included.",
+    "TVP remains the tech-broadcast line and was not modified."
+  ],
+  "files": [
+    {
+      "path": "CAPABILITIES.md",
+      "bytes": 2789,
+      "sha256": "8f4372820f83abe6476f78338dfbb63d38aa65dddf282c508bf9a30ba6a68d8f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3349,
+      "sha256": "54e43815a3b4462802191fbe6e3c313834bf3ff5685e49d7a7db1a7a638473cb"
+    },
+    {
+      "path": "SERIES-snippet.md",
+      "bytes": 151,
+      "sha256": "9aea10c98532640336abc2702d8bc38125d92c0952e9f6301b6de24f7a698a9b"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 4817,
+      "sha256": "240ce99f288a344b0237af3f1d77bf63536266e9679926a1b5a2c4ea31893dc3"
+    },
+    {
+      "path": "START.md",
+      "bytes": 3732,
+      "sha256": "120fe95e5dd0319fd63fe3dc323c560b89ec9e86e1b2b3dd47eef3bbe28b7b28"
+    },
+    {
+      "path": "templates/HANDOFF.md",
+      "bytes": 895,
+      "sha256": "9b8d3bd0835ec27e2f61b572ed623372a90c9a4c5750d65bf2f9ceaf5732b093"
+    },
+    {
+      "path": "templates/TASK.json",
+      "bytes": 1962,
+      "sha256": "3d2919dc98023fd11174f0ca413537ccba959d5cb105a0f48e42e501ec404c49"
+    },
+    {
+      "path": "tests/README.md",
+      "bytes": 556,
+      "sha256": "d633588b9267fe7edd7fdf8fb8f67a16ded901d48035632ee61d23a3838dd157"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/GOLDEN.md",
+      "bytes": 2333,
+      "sha256": "90ed0a4f2a853f61a59450703fee0a5168f824b70a52122c9f53164c3df0abd8"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/INPUT/README.md",
+      "bytes": 535,
+      "sha256": "94ddaf0b95d78fb55b66161396100f9107015bd5ea5d795e79fd19431999d138"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/INPUT/SOURCES.md",
+      "bytes": 1361,
+      "sha256": "662f2a09ae15884544e4adbefb87b10b7ada9a992b48d2e59570349ea7161478"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/INPUT/listing-after.txt",
+      "bytes": 223,
+      "sha256": "d6a0bc0de5b9e9276ce5a96491e7a0110567aead16301d0bdb3307bea65fadf4"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/INPUT/listing-before.txt",
+      "bytes": 190,
+      "sha256": "6ba32c71e301023b20d632e08ff8c568dca1faa1f4a6791ab6229412f4981001"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/INPUT/run-log.txt",
+      "bytes": 377,
+      "sha256": "0198888919d43343df383b7e3db7830508234aeaf35eec2e269f76649e6f1f19"
+    },
+    {
+      "path": "tests/lht-fictional-folder-datestamp/TASK.json",
+      "bytes": 2815,
+      "sha256": "6bc152c2a5847ddf9ca2b0d72b5c1fd098125747c9f97108b615003a7359549f"
+    }
+  ]
+}

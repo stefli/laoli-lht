@@ -1,0 +1,9 @@
+# 虚构运行日志 · 禁止当作真实终端证明
+
+$ folderdatestamp sample-inbox --date 2026-11-21
+renamed: notes.txt -> 2026-11-21-notes.txt
+renamed: invoice-draft.csv -> 2026-11-21-invoice-draft.csv
+renamed: readme.md -> 2026-11-21-readme.md
+skipped (already dated): 2026-10-01-already-named.txt
+skipped (subdirectory): subfolder/keep-me.txt
+done: 3 renamed, 2 skipped

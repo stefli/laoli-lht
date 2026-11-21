@@ -1,0 +1,73 @@
+{
+  "schema_version": "0.1",
+  "timezone": "Asia/Shanghai",
+  "id": "fixture-lht-folder-datestamp-2026-11-21",
+  "line": "LHT",
+  "line_full": "Lao Li Hands-on Tutorials",
+  "bot_nickname": "LHT 老李上手台",
+  "type": "lht-hands-on",
+  "slug": "fixture-folder-datestamp",
+  "topic": "【虚构测试】给当前文件夹文件名加日期前缀（禁止发布）",
+  "single_problem": "怎么把一个文件夹里的文件批量加上当天日期前缀，同时不要误改已经带日期的文件和子文件夹里的文件",
+  "expected_result": "对照 listing-before.txt 与 listing-after.txt：3 个普通文件加上 2026-11-21-，已带前缀文件和子文件夹内文件不变",
+  "audience": "需要整理本地文件的普通使用者（测试用）",
+  "platforms": [
+    "douyin",
+    "channels"
+  ],
+  "aspect": "9:16",
+  "resolution_options": [
+    "1080x1920",
+    "1440x2560"
+  ],
+  "voice": {
+    "specified": null,
+    "verified_available": false,
+    "notes": "本虚构用例默认只做文案与结构验收；未指定、未验证音色。"
+  },
+  "capabilities_needed": {
+    "client": [
+      "read_write_files"
+    ],
+    "gateway": [],
+    "model": []
+  },
+  "paths": {
+    "task": "TASK.json",
+    "handoff": "../../templates/HANDOFF.md",
+    "inputs": "INPUT/",
+    "evidence": "INPUT/",
+    "src": "",
+    "outputs": ""
+  },
+  "input_evidence": [
+    "tests/lht-fictional-folder-datestamp/INPUT/SOURCES.md",
+    "tests/lht-fictional-folder-datestamp/INPUT/listing-before.txt",
+    "tests/lht-fictional-folder-datestamp/INPUT/listing-after.txt",
+    "tests/lht-fictional-folder-datestamp/INPUT/run-log.txt"
+  ],
+  "status": "intake",
+  "blocker": "本测试包不附带真实录屏或可运行程序，因此默认不能声称 9:16 成片已完成",
+  "next_step": "按 GOLDEN 写出三步跟做、一个坑和结果复核；标明虚构测试、禁止发布",
+  "deliverables": {
+    "preview_1080p_h264": "not_applicable_no_footage",
+    "master": "not_applicable_no_footage",
+    "source_zip": "not_applicable_no_footage",
+    "script": "not_started",
+    "step_evidence_list": "not_started",
+    "acceptance_record": "not_started"
+  },
+  "render_template_status": "pending_sample_acceptance",
+  "acceptance": {
+    "first_3s_real_result": "not_applicable_no_footage",
+    "three_steps_followable": "not_started",
+    "pitfall_and_verdict_evidenced": "not_started",
+    "no_fake_ui_or_privacy": "must_pass_copy",
+    "aspect_9x16_safe": "not_applicable_no_footage",
+    "voice_over_bgm": "not_applicable_no_footage",
+    "preview_master_in_sync": "not_applicable_no_footage",
+    "source_pack_no_secrets": "not_started"
+  },
+  "hosts_verified": [],
+  "notes": "虚构测试用例。不得发布，不可当作新闻。不得把 FolderDateStamp 写成真实已上架产品。"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "timezone": "Asia/Shanghai",
+  "id": "",
+  "line": "LHT",
+  "line_full": "Lao Li Hands-on Tutorials",
+  "bot_nickname": "LHT 老李上手台",
+  "type": "lht-hands-on",
+  "slug": "",
+  "topic": "",
+  "single_problem": "",
+  "expected_result": "",
+  "audience": "",
+  "platforms": [
+    "douyin",
+    "channels"
+  ],
+  "aspect": "9:16",
+  "resolution_options": [
+    "1080x1920",
+    "1440x2560"
+  ],
+  "voice": {
+    "specified": null,
+    "verified_available": false,
+    "notes": "只填写本任务已验证可用的音色；不要写死为所有项目的永久默认。"
+  },
+  "capabilities_needed": {
+    "client": [
+      "read_write_files",
+      "screen_recording_or_import",
+      "ffmpeg_or_equivalent"
+    ],
+    "gateway": [],
+    "model": []
+  },
+  "paths": {
+    "task": "TASK.json",
+    "handoff": "HANDOFF.md",
+    "inputs": "inputs/",
+    "evidence": "evidence/",
+    "src": "src/",
+    "outputs": "outputs/"
+  },
+  "input_evidence": [],
+  "status": "intake",
+  "blocker": "",
+  "next_step": "先填单一问题、预期结果和真实证据路径，并做能力检测",
+  "deliverables": {
+    "preview_1080p_h264": "not_started",
+    "master": "not_started",
+    "source_zip": "not_started",
+    "script": "not_started",
+    "step_evidence_list": "not_started",
+    "acceptance_record": "not_started"
+  },
+  "render_template_status": "pending_sample_acceptance",
+  "acceptance": {
+    "first_3s_real_result": "not_started",
+    "three_steps_followable": "not_started",
+    "pitfall_and_verdict_evidenced": "not_started",
+    "no_fake_ui_or_privacy": "not_started",
+    "aspect_9x16_safe": "not_started",
+    "voice_over_bgm": "not_started",
+    "preview_master_in_sync": "not_started",
+    "source_pack_no_secrets": "not_started"
+  },
+  "hosts_verified": [],
+  "notes": "hosts_verified 只记录实际跑过的客户端。render_template_status 在样片源模板验收前保持 pending_sample_acceptance。"
+}
